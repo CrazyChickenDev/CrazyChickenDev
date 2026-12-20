@@ -23,6 +23,9 @@ I'm the **Founder & CEO of [WorkspaceNest](https://workspacenest.ng) 🪑**, a L
 - 📙 Check out my [LinkedIn](https://www.linkedin.com/in/nwaobidaniel/)
 - 🎉 Fun fact: I ❤️ music, anime and gaming
 
+### 🖥️ My DevSetup
+<img src="https://img.shields.io/badge/Mac%20mini%20M4-555555.svg?style=flat-square&logo=apple&logoColor=white"> <img src="https://img.shields.io/badge/macOS-555555.svg?style=flat-square&logo=macos&logoColor=white"> <img src="https://img.shields.io/badge/Chrome-555555.svg?style=flat-square&logo=googlechrome&logoColor=FABC0C"> <img src="https://img.shields.io/badge/VS%20Code-555555.svg?style=flat-square&logo=visualstudiocode&logoColor=007ACC">
+
 ### ⚙️ Some Tools and Tech I use
 <code><img height="30" alt="typescript" src="https://raw.githubusercontent.com/github/explore/main/topics/typescript/typescript.png"></code>
 <code><img height="30" alt="javascript" src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png"></code>
@@ -32,8 +35,3 @@ I'm the **Founder & CEO of [WorkspaceNest](https://workspacenest.ng) 🪑**, a L
 <code><img height="30" alt="python" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png"></code>
 <code><img height="30" alt="php" src="https://raw.githubusercontent.com/github/explore/main/topics/php/php.png"></code>
 <code><img height="30" alt="git" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png"></code>
-
-### 🚀 Quick Stats
-<p align="left">
-<img width="450" src="https://github-readme-stats.vercel.app/api?username=CrazyChickenDev&show_icons=true&line_height=21&theme=react&include_all_commits=true" alt="Daniel's GitHub Stats" />
-</p>
