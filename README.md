@@ -1,29 +1,39 @@
-# Hi, I'm Daniel Nwaobi
+<h1><img width="30px" src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif"> Howdy! I am <a href="https://github.com/CrazyChickenDev">Daniel</a></h1>
 
-Founder & CEO of **[WorkspaceNest](https://workspacenest.ng)**, a Lagos-based company that designs and installs ergonomic workspaces and backup power for remote professionals and small businesses. Computer engineer (B.Eng) and former GitHub Campus Expert.
+### 📬 Find me at
+[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/nwaobidaniel/)
+[![X Badge](https://img.shields.io/badge/-@daniel__nwaobi-black?style=flat-square&logo=x&logoColor=white)](https://x.com/daniel_nwaobi)
+[![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:dannychukz15@gmail.com)
+[![WorkspaceNest Badge](https://img.shields.io/badge/-WorkspaceNest-ffb400?style=flat-square&logo=googlechrome&logoColor=white)](https://workspacenest.ng)
+[![NestBuild Badge](https://img.shields.io/badge/-NestBuild-2EC866?style=flat-square&logo=vercel&logoColor=white)](https://getnestbuild.vercel.app)
 
-### What I'm building
+### A little about me...
+I'm the **Founder & CEO of [WorkspaceNest](https://workspacenest.ng) 🪑**, a Lagos-based company that designs and installs ergonomic workspaces and backup power for remote professionals and small businesses. I'm a **Computer Engineer 💻** who loves building products that solve real problems. <br/><br/>
 
-- **[WorkspaceNest](https://workspacenest.ng)**: workspace design, fit-outs and power solutions across Nigeria.
-- **[NestBuild](https://getnestbuild.vercel.app)**: an AI workspace planner with a 3D room builder. 300+ users and 500+ plans made.
-- AI-assisted build and content pipelines with Claude Code.
+## ⚡️ A Few Quick Facts
 
-Most of my current work lives in private repositories.
+- 🔭 I'm currently building **[NestBuild](https://getnestbuild.vercel.app)**, an AI workspace planner with a 3D room builder (300+ users, 500+ plans made)
+- 🛠 I enjoy working on
+  - 🧊 3D and interactive web experiences
+  - 🤖 AI-assisted product building with Claude Code
+  - 🎬 Automated content pipelines
+- 🎓 Former GitHub Campus Expert
+- 🔒 Most of my current work lives in private repositories
+- 💬 Ask me about TypeScript, Next.js, AI workflows and workspace design
+- 📙 Check out my [LinkedIn](https://www.linkedin.com/in/nwaobidaniel/)
+- 🎉 Fun fact: I ❤️ music, anime and gaming
 
-### Background
+### ⚙️ Some Tools and Tech I use
+<code><img height="30" alt="typescript" src="https://raw.githubusercontent.com/github/explore/main/topics/typescript/typescript.png"></code>
+<code><img height="30" alt="javascript" src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png"></code>
+<code><img height="30" alt="react" src="https://raw.githubusercontent.com/github/explore/main/topics/react/react.png"></code>
+<code><img height="30" alt="nextjs" src="https://raw.githubusercontent.com/github/explore/main/topics/nextjs/nextjs.png"></code>
+<code><img height="30" alt="nodejs" src="https://raw.githubusercontent.com/github/explore/main/topics/nodejs/nodejs.png"></code>
+<code><img height="30" alt="python" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png"></code>
+<code><img height="30" alt="php" src="https://raw.githubusercontent.com/github/explore/main/topics/php/php.png"></code>
+<code><img height="30" alt="git" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png"></code>
 
-- Web Developer, Muzzlabs (2018 to 2021)
-- GitHub Campus Expert (2020 to 2021)
-- Web Developer and Designer, Wisper (2021 to 2022)
-- Technical Lead, Harmony Regional DAO (2021 to 2022)
-- Freelance Web Developer and Designer, WeLoveNoCode (2022 to 2024)
-
-### Stack
-
-TypeScript · JavaScript · React · Next.js · Node.js · Python · PHP · Git
-
-### Contact
-
-- Email: dannychukz15@gmail.com
-- LinkedIn: [linkedin.com/in/nwaobidaniel](https://www.linkedin.com/in/nwaobidaniel/)
-- X: [@daniel_nwaobi](https://x.com/daniel_nwaobi)
+### 🚀 Quick Stats
+<p align="left">
+<img width="450" src="https://github-readme-stats.vercel.app/api?username=CrazyChickenDev&show_icons=true&line_height=21&theme=react&include_all_commits=true" alt="Daniel's GitHub Stats" />
+</p>
