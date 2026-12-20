@@ -8,17 +8,19 @@
 [![NestBuild Badge](https://img.shields.io/badge/-NestBuild-2EC866?style=flat-square&logo=vercel&logoColor=white)](https://getnestbuild.vercel.app)
 
 ### A little about me...
-I'm the **Founder & CEO of [WorkspaceNest](https://workspacenest.ng) 🪑**, a Lagos-based company that designs and installs ergonomic workspaces and backup power for remote professionals and small businesses. I'm a **Computer Engineer 💻** who loves building products that solve real problems. <br/><br/>
+I'm a **Software Engineer 💻** who builds products end to end, from 3D web apps to AI-assisted tools. I'm also the **founder of [WorkspaceNest](https://workspacenest.ng) 🪑**, a Lagos-based company that designs and installs ergonomic workspaces, where I built **[NestBuild](https://getnestbuild.vercel.app)**, an AI workspace planner. <br/><br/>
 
 ## ⚡️ A Few Quick Facts
 
+- 💼 I'm open to software engineering roles (remote friendly)
 - 🔭 I'm currently building **[NestBuild](https://getnestbuild.vercel.app)**, an AI workspace planner with a 3D room builder (300+ users, 500+ plans made)
 - 🛠 I enjoy working on
   - 🧊 3D and interactive web experiences
   - 🤖 AI-assisted product building with Claude Code
   - 🎬 Automated content pipelines
 - 🎓 Former GitHub Campus Expert
-- 🔒 Most of my current work lives in private repositories
+- 🧪 Public samples of recent work: [desk-setup-viewer](https://github.com/CrazyChickenDev/desk-setup-viewer) and [ad-batch-pipeline](https://github.com/CrazyChickenDev/ad-batch-pipeline)
+- 🔒 Most of my other current work lives in private repositories
 - 💬 Ask me about TypeScript, Next.js, AI workflows and workspace design
 - 📙 Check out my [LinkedIn](https://www.linkedin.com/in/nwaobidaniel/)
 - 🎉 Fun fact: I ❤️ music, anime and gaming
